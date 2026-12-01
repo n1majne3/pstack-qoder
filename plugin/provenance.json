@@ -1,11 +1,11 @@
 {
   "upstream": {
     "repository": "https://github.com/cursor/plugins.git",
-    "commit": "4d5593ed7f5d978ab643800443aad3d8c131d289",
-    "tree": "e7c3c1d3bd62fd84ffa7ffdbe91fa0f4983425ac",
-    "sha256": "ae42cbed63f8da1c7eeecfd0dd3ce9994709a16957d192573645562b9310abd0",
-    "version": "0.15.49"
+    "commit": "49bee94fc8ff73daa26479d9e228131f4ade5d49",
+    "tree": "ee608fe32cc8c846e6d265c54f0e214afeff5bfa",
+    "sha256": "688848849afc3eae8d0806a9ed15d6b89e0a4ff8b25f9f6124f4a901c200a0b3",
+    "version": "0.15.50"
   },
-  "payloadSha256": "71870d5474c04adb14089a67a3b877ae9dc0ad6697e09646285be5c5690053f6",
-  "release": "v0.15.49+71870d5474c0"
+  "payloadSha256": "81b6b620f2b8e00b9508c6fd1a77648e733dbbfc26d5185ad082ae5611bf384d",
+  "release": "v0.15.50+81b6b620f2b8"
 }
